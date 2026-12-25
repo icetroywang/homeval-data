@@ -1,0 +1,83 @@
+name: MOI Real Price ETL
+
+on:
+  schedule:
+    # 內政部實價登錄多在每月 1、11、21 日發布，隔日台灣時間 10:15 (UTC 02:15) 更新
+    - cron: "15 2 2,12,22 * *"
+  push:
+    paths:
+      - "raw_data/*.zip"
+      - "scripts/build_moi_data.py"
+  workflow_dispatch:
+    inputs:
+      use_sample:
+        description: "勾選 true 先跑模擬測試資料（驗證管線通不通）"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+      target_cities:
+        description: "縣市代碼（逗號分隔，如 e=高雄）"
+        required: false
+        default: "e"
+      target_districts:
+        description: "行政區（逗號分隔，或填 ALL）"
+        required: false
+        default: "小港區"
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run ETL script
+        env:
+          TARGET_CITY_CODES: ${{ github.event.inputs.target_cities || 'e' }}
+          TARGET_DISTRICTS: ${{ github.event.inputs.target_districts || '小港區' }}
+        run: |
+          if [ "${{ github.event.inputs.use_sample }}" = "true" ]; then
+            python scripts/build_moi_data.py --sample --cities "$TARGET_CITY_CODES" --districts "$TARGET_DISTRICTS"
+          else
+            python scripts/build_moi_data.py --cities "$TARGET_CITY_CODES" --districts "$TARGET_DISTRICTS"
+          fi
+
+      - name: Commit updated JSON if changed
+        id: git_step
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest/
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "資料沒有異動，略過 commit。"
+          else
+            VER=$(python -c "import json; print(json.load(open('data/latest/manifest.json'))['dataset_version'])")
+            git commit -m "chore(data): update MOI realprice dataset $VER"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "dataset_version=$VER" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Notify Cloudflare Worker dataset version (Optional)
+        if: steps.git_step.outputs.changed == 'true' && secrets.HOMEVAL_WORKER_URL != '' && secrets.HOMEVAL_API_TOKEN != ''
+        env:
+          WORKER_URL: ${{ secrets.HOMEVAL_WORKER_URL }}
+          API_TOKEN: ${{ secrets.HOMEVAL_API_TOKEN }}
+          DATASET_VER: ${{ steps.git_step.outputs.dataset_version }}
+        run: |
+          curl -fsSL -X POST "${WORKER_URL%/}/admin/dataset-meta" \
+            -H "Content-Type: application/json" \
+            -H "Authorization: Bearer ${API_TOKEN}" \
+            -d "{\"dataset_version\":\"${DATASET_VER}\",\"source\":\"github-actions-etl\"}"
