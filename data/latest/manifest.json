@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "dataset_version": "2026-12-21",
-  "data_origin": "sample_demo",
-  "generated_at": "2026-12-25T21:35:59+08:00",
+  "data_origin": "moi_download:https://plvr.land.moi.gov.tw/Download?type=zip&fileName=lvr_landcsv.zip",
+  "generated_at": "2026-12-25T21:50:28+08:00",
   "source_credit": "內政部不動產交易實價查詢服務網開放資料（經車位拆算與異常旗標處理）",
   "stats": {
-    "raw_rows_scanned": 5,
-    "house_tx_kept": 5,
-    "tx_with_exclude_flags": 2,
+    "raw_rows_scanned": 1144,
+    "house_tx_kept": 22,
+    "tx_with_exclude_flags": 10,
     "district_files": 1
   },
   "files": [
@@ -16,8 +16,8 @@
       "city_name": "高雄市",
       "district": "小港區",
       "file": "e_xiaogang.json",
-      "case_count": 3,
-      "tx_count": 5
+      "case_count": 22,
+      "tx_count": 22
     }
   ]
 }
