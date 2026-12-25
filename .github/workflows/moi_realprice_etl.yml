@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       use_sample:
-        description: "勾選 true 先跑模擬測試資料（驗證管線通不通）"
+        description: "選 true 先跑模擬測試資料（驗證管線通不通）"
         required: false
         default: "false"
         type: choice
@@ -46,8 +46,9 @@ jobs:
         env:
           TARGET_CITY_CODES: ${{ github.event.inputs.target_cities || 'e' }}
           TARGET_DISTRICTS: ${{ github.event.inputs.target_districts || '小港區' }}
+          USE_SAMPLE: ${{ github.event.inputs.use_sample || 'false' }}
         run: |
-          if [ "${{ github.event.inputs.use_sample }}" = "true" ]; then
+          if [ "$USE_SAMPLE" = "true" ]; then
             python scripts/build_moi_data.py --sample --cities "$TARGET_CITY_CODES" --districts "$TARGET_DISTRICTS"
           else
             python scripts/build_moi_data.py --cities "$TARGET_CITY_CODES" --districts "$TARGET_DISTRICTS"
@@ -63,7 +64,7 @@ jobs:
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "資料沒有異動，略過 commit。"
           else
-            VER=$(python -c "import json; print(json.load(open('data/latest/manifest.json'))['dataset_version'])")
+            VER=$(python -c "import json; print(json.load(open('data/latest/manifest.json', encoding='utf-8'))['dataset_version'])")
             git commit -m "chore(data): update MOI realprice dataset $VER"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -71,13 +72,17 @@ jobs:
           fi
 
       - name: Notify Cloudflare Worker dataset version (Optional)
-        if: steps.git_step.outputs.changed == 'true' && secrets.HOMEVAL_WORKER_URL != '' && secrets.HOMEVAL_API_TOKEN != ''
+        if: steps.git_step.outputs.changed == 'true'
         env:
           WORKER_URL: ${{ secrets.HOMEVAL_WORKER_URL }}
           API_TOKEN: ${{ secrets.HOMEVAL_API_TOKEN }}
           DATASET_VER: ${{ steps.git_step.outputs.dataset_version }}
         run: |
-          curl -fsSL -X POST "${WORKER_URL%/}/admin/dataset-meta" \
-            -H "Content-Type: application/json" \
-            -H "Authorization: Bearer ${API_TOKEN}" \
-            -d "{\"dataset_version\":\"${DATASET_VER}\",\"source\":\"github-actions-etl\"}"
+          if [ -n "$WORKER_URL" ] && [ -n "$API_TOKEN" ]; then
+            curl -fsSL -X POST "${WORKER_URL%/}/admin/dataset-meta" \
+              -H "Content-Type: application/json" \
+              -H "Authorization: Bearer ${API_TOKEN}" \
+              -d "{\"dataset_version\":\"${DATASET_VER}\",\"source\":\"github-actions-etl\"}"
+          else
+            echo "未設定 Worker Secrets，略過通知。"
+          fi
