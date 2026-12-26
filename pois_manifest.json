@@ -1,0 +1,753 @@
+{
+  "schema_version": "1.0",
+  "city_code": "e",
+  "city_name": "高雄市",
+  "source": "osm_overpass",
+  "credit": "© OpenStreetMap contributors (ODbL) — 公開候選點位均標記為 pending_verify，請現場覆核",
+  "updated_at": "2026-12-26T23:48:23+08:00",
+  "last_scope": "新興區",
+  "last_mirror": "https://overpass-api.de/api/interpreter",
+  "stats": {
+    "poi_total": 4326,
+    "districts_fetched": 38,
+    "districts_with_pois": 38,
+    "last_fetched_count": 343,
+    "last_category_counts": {
+      "加油站": 40,
+      "禮儀／葬儀相關": 13,
+      "變電所": 14,
+      "資源回收／廢棄物場": 10,
+      "KTV／特種營業": 16,
+      "宮廟／陣頭熱點": 123,
+      "高架道路": 15,
+      "施工噪音": 104,
+      "犬舍／寵物寄養": 8
+    },
+    "total_category_counts": {
+      "加油站": 451,
+      "變電所": 181,
+      "KTV／特種營業": 70,
+      "宮廟／陣頭熱點": 1880,
+      "施工噪音": 532,
+      "禮儀／葬儀相關": 743,
+      "收容中心": 5,
+      "犬舍／寵物寄養": 55,
+      "資源回收／廢棄物場": 109,
+      "瓦斯行": 16,
+      "高架道路": 284
+    }
+  },
+  "files": [
+    {
+      "district": "鹽埕區",
+      "slug": "yancheng",
+      "file_json": "pois_e_yancheng.json",
+      "file_js": "pois_e_yancheng.js",
+      "size_kb": 13.5,
+      "poi_count": 35,
+      "category_counts": {
+        "加油站": 2,
+        "變電所": 2,
+        "KTV／特種營業": 2,
+        "宮廟／陣頭熱點": 27,
+        "施工噪音": 2
+      },
+      "data_hash": "f5ce65bec5fc",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "鼓山區",
+      "slug": "gushan",
+      "file_json": "pois_e_gushan.json",
+      "file_js": "pois_e_gushan.js",
+      "size_kb": 25.9,
+      "poi_count": 67,
+      "category_counts": {
+        "加油站": 3,
+        "禮儀／葬儀相關": 2,
+        "變電所": 1,
+        "宮廟／陣頭熱點": 35,
+        "收容中心": 1,
+        "KTV／特種營業": 1,
+        "施工噪音": 22,
+        "犬舍／寵物寄養": 2
+      },
+      "data_hash": "a3cd3905689a",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "左營區",
+      "slug": "zuoying",
+      "file_json": "pois_e_zuoying.json",
+      "file_js": "pois_e_zuoying.js",
+      "size_kb": 46.6,
+      "poi_count": 122,
+      "category_counts": {
+        "加油站": 9,
+        "變電所": 2,
+        "資源回收／廢棄物場": 11,
+        "KTV／特種營業": 2,
+        "宮廟／陣頭熱點": 34,
+        "瓦斯行": 2,
+        "禮儀／葬儀相關": 2,
+        "高架道路": 11,
+        "施工噪音": 44,
+        "犬舍／寵物寄養": 5
+      },
+      "data_hash": "8ac50acc1d12",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "楠梓區",
+      "slug": "nanzi",
+      "file_json": "pois_e_nanzi.json",
+      "file_js": "pois_e_nanzi.js",
+      "size_kb": 22.3,
+      "poi_count": 59,
+      "category_counts": {
+        "加油站": 9,
+        "變電所": 2,
+        "宮廟／陣頭熱點": 13,
+        "瓦斯行": 1,
+        "資源回收／廢棄物場": 4,
+        "施工噪音": 27,
+        "犬舍／寵物寄養": 3
+      },
+      "data_hash": "b090ac80e97a",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "三民區",
+      "slug": "sanmin",
+      "file_json": "pois_e_sanmin.json",
+      "file_js": "pois_e_sanmin.js",
+      "size_kb": 45.3,
+      "poi_count": 119,
+      "category_counts": {
+        "加油站": 19,
+        "禮儀／葬儀相關": 10,
+        "變電所": 4,
+        "KTV／特種營業": 5,
+        "宮廟／陣頭熱點": 47,
+        "資源回收／廢棄物場": 5,
+        "高架道路": 7,
+        "施工噪音": 19,
+        "犬舍／寵物寄養": 3
+      },
+      "data_hash": "bd18a2bc52ce",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "新興區",
+      "slug": "xinxing",
+      "file_json": "pois_e_xinxing.json",
+      "file_js": "pois_e_xinxing.js",
+      "size_kb": 127.6,
+      "poi_count": 343,
+      "category_counts": {
+        "加油站": 40,
+        "禮儀／葬儀相關": 13,
+        "變電所": 14,
+        "資源回收／廢棄物場": 10,
+        "KTV／特種營業": 16,
+        "宮廟／陣頭熱點": 123,
+        "高架道路": 15,
+        "施工噪音": 104,
+        "犬舍／寵物寄養": 8
+      },
+      "data_hash": "a3591000b4b2",
+      "fetched_at": "2026-12-26T23:48:23+08:00"
+    },
+    {
+      "district": "前金區",
+      "slug": "qianjin",
+      "file_json": "pois_e_qianjin.json",
+      "file_js": "pois_e_qianjin.js",
+      "size_kb": 15.2,
+      "poi_count": 40,
+      "category_counts": {
+        "加油站": 5,
+        "資源回收／廢棄物場": 1,
+        "KTV／特種營業": 2,
+        "宮廟／陣頭熱點": 8,
+        "施工噪音": 23,
+        "犬舍／寵物寄養": 1
+      },
+      "data_hash": "42ff2139ac7a",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "苓雅區",
+      "slug": "lingya",
+      "file_json": "pois_e_lingya.json",
+      "file_js": "pois_e_lingya.js",
+      "size_kb": 20.9,
+      "poi_count": 54,
+      "category_counts": {
+        "加油站": 9,
+        "變電所": 3,
+        "KTV／特種營業": 7,
+        "宮廟／陣頭熱點": 18,
+        "資源回收／廢棄物場": 2,
+        "高架道路": 6,
+        "施工噪音": 8,
+        "犬舍／寵物寄養": 1
+      },
+      "data_hash": "43a571c9c747",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "前鎮區",
+      "slug": "qianzhen",
+      "file_json": "pois_e_qianzhen.json",
+      "file_js": "pois_e_qianzhen.js",
+      "size_kb": 17.9,
+      "poi_count": 46,
+      "category_counts": {
+        "加油站": 6,
+        "變電所": 3,
+        "KTV／特種營業": 3,
+        "宮廟／陣頭熱點": 12,
+        "高架道路": 6,
+        "施工噪音": 15,
+        "犬舍／寵物寄養": 1
+      },
+      "data_hash": "31b42919d45d",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "旗津區",
+      "slug": "qijin",
+      "file_json": "pois_e_qijin.json",
+      "file_js": "pois_e_qijin.js",
+      "size_kb": 5.8,
+      "poi_count": 14,
+      "category_counts": {
+        "加油站": 1,
+        "禮儀／葬儀相關": 1,
+        "宮廟／陣頭熱點": 11,
+        "KTV／特種營業": 1
+      },
+      "data_hash": "1c3ea0ac5e6e",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "小港區",
+      "slug": "xiaogang",
+      "file_json": "pois_e_xiaogang.json",
+      "file_js": "pois_e_xiaogang.js",
+      "size_kb": 30.6,
+      "poi_count": 80,
+      "category_counts": {
+        "加油站": 10,
+        "禮儀／葬儀相關": 33,
+        "變電所": 6,
+        "資源回收／廢棄物場": 8,
+        "KTV／特種營業": 2,
+        "宮廟／陣頭熱點": 12,
+        "高架道路": 1,
+        "施工噪音": 8
+      },
+      "data_hash": "f6cdb2292107",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "鳳山區",
+      "slug": "fengshan",
+      "file_json": "pois_e_fengshan.json",
+      "file_js": "pois_e_fengshan.js",
+      "size_kb": 23.3,
+      "poi_count": 60,
+      "category_counts": {
+        "加油站": 8,
+        "宮廟／陣頭熱點": 34,
+        "高架道路": 3,
+        "KTV／特種營業": 1,
+        "施工噪音": 10,
+        "犬舍／寵物寄養": 2,
+        "資源回收／廢棄物場": 2
+      },
+      "data_hash": "36341b9524a0",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "林園區",
+      "slug": "linyuan",
+      "file_json": "pois_e_linyuan.json",
+      "file_js": "pois_e_linyuan.js",
+      "size_kb": 92.8,
+      "poi_count": 249,
+      "category_counts": {
+        "加油站": 19,
+        "禮儀／葬儀相關": 79,
+        "變電所": 13,
+        "資源回收／廢棄物場": 2,
+        "宮廟／陣頭熱點": 127,
+        "高架道路": 2,
+        "施工噪音": 7
+      },
+      "data_hash": "57cad90d4403",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "大寮區",
+      "slug": "daliao",
+      "file_json": "pois_e_daliao.json",
+      "file_js": "pois_e_daliao.js",
+      "size_kb": 69.4,
+      "poi_count": 185,
+      "category_counts": {
+        "加油站": 23,
+        "禮儀／葬儀相關": 76,
+        "變電所": 4,
+        "資源回收／廢棄物場": 3,
+        "宮廟／陣頭熱點": 59,
+        "高架道路": 12,
+        "施工噪音": 8
+      },
+      "data_hash": "b40e62971138",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "大樹區",
+      "slug": "dashu",
+      "file_json": "pois_e_dashu.json",
+      "file_js": "pois_e_dashu.js",
+      "size_kb": 99.5,
+      "poi_count": 267,
+      "category_counts": {
+        "加油站": 34,
+        "禮儀／葬儀相關": 96,
+        "變電所": 15,
+        "資源回收／廢棄物場": 2,
+        "宮廟／陣頭熱點": 83,
+        "收容中心": 1,
+        "高架道路": 17,
+        "KTV／特種營業": 3,
+        "施工噪音": 15,
+        "犬舍／寵物寄養": 1
+      },
+      "data_hash": "bed28f297736",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "大社區",
+      "slug": "dashe",
+      "file_json": "pois_e_dashe.json",
+      "file_js": "pois_e_dashe.js",
+      "size_kb": 22.4,
+      "poi_count": 58,
+      "category_counts": {
+        "加油站": 6,
+        "禮儀／葬儀相關": 7,
+        "變電所": 3,
+        "KTV／特種營業": 1,
+        "宮廟／陣頭熱點": 25,
+        "收容中心": 1,
+        "高架道路": 13,
+        "施工噪音": 2
+      },
+      "data_hash": "f75ebcfabfcd",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "仁武區",
+      "slug": "renwu",
+      "file_json": "pois_e_renwu.json",
+      "file_js": "pois_e_renwu.js",
+      "size_kb": 21.3,
+      "poi_count": 55,
+      "category_counts": {
+        "加油站": 5,
+        "禮儀／葬儀相關": 5,
+        "變電所": 4,
+        "宮廟／陣頭熱點": 17,
+        "高架道路": 13,
+        "施工噪音": 9,
+        "犬舍／寵物寄養": 2
+      },
+      "data_hash": "6fe12fec7808",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "鳥松區",
+      "slug": "niaosong",
+      "file_json": "pois_e_niaosong.json",
+      "file_js": "pois_e_niaosong.js",
+      "size_kb": 19.8,
+      "poi_count": 52,
+      "category_counts": {
+        "加油站": 3,
+        "禮儀／葬儀相關": 18,
+        "變電所": 2,
+        "宮廟／陣頭熱點": 23,
+        "施工噪音": 6
+      },
+      "data_hash": "967d26f0a537",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "岡山區",
+      "slug": "gangshan",
+      "file_json": "pois_e_gangshan.json",
+      "file_js": "pois_e_gangshan.js",
+      "size_kb": 25.6,
+      "poi_count": 67,
+      "category_counts": {
+        "加油站": 12,
+        "禮儀／葬儀相關": 8,
+        "變電所": 8,
+        "KTV／特種營業": 3,
+        "宮廟／陣頭熱點": 23,
+        "資源回收／廢棄物場": 1,
+        "高架道路": 5,
+        "施工噪音": 5,
+        "犬舍／寵物寄養": 2
+      },
+      "data_hash": "dc0c6e191b79",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "橋頭區",
+      "slug": "qiaotou",
+      "file_json": "pois_e_qiaotou.json",
+      "file_js": "pois_e_qiaotou.js",
+      "size_kb": 10.8,
+      "poi_count": 27,
+      "category_counts": {
+        "加油站": 2,
+        "禮儀／葬儀相關": 1,
+        "宮廟／陣頭熱點": 14,
+        "高架道路": 4,
+        "施工噪音": 5,
+        "犬舍／寵物寄養": 1
+      },
+      "data_hash": "94dfdb41ad4a",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "燕巢區",
+      "slug": "yanchao",
+      "file_json": "pois_e_yanchao.json",
+      "file_js": "pois_e_yanchao.js",
+      "size_kb": 29.2,
+      "poi_count": 76,
+      "category_counts": {
+        "加油站": 5,
+        "禮儀／葬儀相關": 14,
+        "變電所": 2,
+        "資源回收／廢棄物場": 1,
+        "宮廟／陣頭熱點": 37,
+        "收容中心": 1,
+        "高架道路": 15,
+        "施工噪音": 1
+      },
+      "data_hash": "98c84ee53825",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "田寮區",
+      "slug": "tianliao",
+      "file_json": "pois_e_tianliao.json",
+      "file_js": "pois_e_tianliao.js",
+      "size_kb": 11.5,
+      "poi_count": 29,
+      "category_counts": {
+        "禮儀／葬儀相關": 5,
+        "變電所": 1,
+        "宮廟／陣頭熱點": 21,
+        "資源回收／廢棄物場": 2
+      },
+      "data_hash": "6a26d9be68b2",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "阿蓮區",
+      "slug": "alian",
+      "file_json": "pois_e_alian.json",
+      "file_js": "pois_e_alian.js",
+      "size_kb": 42.0,
+      "poi_count": 111,
+      "category_counts": {
+        "加油站": 10,
+        "禮儀／葬儀相關": 33,
+        "變電所": 4,
+        "資源回收／廢棄物場": 1,
+        "宮廟／陣頭熱點": 44,
+        "高架道路": 13,
+        "施工噪音": 6
+      },
+      "data_hash": "229909b148ce",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "路竹區",
+      "slug": "luzhu",
+      "file_json": "pois_e_luzhu.json",
+      "file_js": "pois_e_luzhu.js",
+      "size_kb": 12.4,
+      "poi_count": 32,
+      "category_counts": {
+        "加油站": 8,
+        "禮儀／葬儀相關": 2,
+        "變電所": 5,
+        "資源回收／廢棄物場": 1,
+        "宮廟／陣頭熱點": 9,
+        "高架道路": 2,
+        "施工噪音": 3,
+        "犬舍／寵物寄養": 2
+      },
+      "data_hash": "6326db284d37",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "湖內區",
+      "slug": "hunei",
+      "file_json": "pois_e_hunei.json",
+      "file_js": "pois_e_hunei.js",
+      "size_kb": 254.5,
+      "poi_count": 685,
+      "category_counts": {
+        "加油站": 81,
+        "禮儀／葬儀相關": 78,
+        "變電所": 29,
+        "資源回收／廢棄物場": 28,
+        "KTV／特種營業": 12,
+        "宮廟／陣頭熱點": 301,
+        "收容中心": 1,
+        "瓦斯行": 6,
+        "高架道路": 54,
+        "施工噪音": 84,
+        "犬舍／寵物寄養": 11
+      },
+      "data_hash": "31cdbed477bc",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "茄萣區",
+      "slug": "qieding",
+      "file_json": "pois_e_qieding.json",
+      "file_js": "pois_e_qieding.js",
+      "size_kb": 185.4,
+      "poi_count": 499,
+      "category_counts": {
+        "加油站": 41,
+        "禮儀／葬儀相關": 78,
+        "變電所": 17,
+        "資源回收／廢棄物場": 17,
+        "KTV／特種營業": 8,
+        "宮廟／陣頭熱點": 242,
+        "瓦斯行": 4,
+        "高架道路": 2,
+        "施工噪音": 82,
+        "犬舍／寵物寄養": 8
+      },
+      "data_hash": "8c647385c3b2",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "永安區",
+      "slug": "yongan",
+      "file_json": "pois_e_yongan.json",
+      "file_js": "pois_e_yongan.js",
+      "size_kb": 6.8,
+      "poi_count": 17,
+      "category_counts": {
+        "加油站": 1,
+        "禮儀／葬儀相關": 1,
+        "變電所": 4,
+        "宮廟／陣頭熱點": 9,
+        "施工噪音": 2
+      },
+      "data_hash": "c6cd53a4b5a0",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "彌陀區",
+      "slug": "mituo",
+      "file_json": "pois_e_mituo.json",
+      "file_js": "pois_e_mituo.js",
+      "size_kb": 5.0,
+      "poi_count": 12,
+      "category_counts": {
+        "加油站": 2,
+        "禮儀／葬儀相關": 2,
+        "宮廟／陣頭熱點": 8
+      },
+      "data_hash": "d847cabd8cef",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "梓官區",
+      "slug": "ziguan",
+      "file_json": "pois_e_ziguan.json",
+      "file_js": "pois_e_ziguan.js",
+      "size_kb": 12.6,
+      "poi_count": 32,
+      "category_counts": {
+        "加油站": 4,
+        "禮儀／葬儀相關": 2,
+        "宮廟／陣頭熱點": 23,
+        "瓦斯行": 1,
+        "KTV／特種營業": 1,
+        "犬舍／寵物寄養": 1
+      },
+      "data_hash": "b9e52020d732",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "旗山區",
+      "slug": "qishan",
+      "file_json": "pois_e_qishan.json",
+      "file_js": "pois_e_qishan.js",
+      "size_kb": 20.8,
+      "poi_count": 54,
+      "category_counts": {
+        "加油站": 10,
+        "禮儀／葬儀相關": 7,
+        "變電所": 2,
+        "宮廟／陣頭熱點": 25,
+        "高架道路": 9,
+        "資源回收／廢棄物場": 1
+      },
+      "data_hash": "7879e7b7e2db",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "美濃區",
+      "slug": "meinong",
+      "file_json": "pois_e_meinong.json",
+      "file_js": "pois_e_meinong.js",
+      "size_kb": 24.7,
+      "poi_count": 64,
+      "category_counts": {
+        "加油站": 1,
+        "禮儀／葬儀相關": 18,
+        "變電所": 2,
+        "宮廟／陣頭熱點": 41,
+        "施工噪音": 1,
+        "犬舍／寵物寄養": 1
+      },
+      "data_hash": "0b741095e53a",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "六龜區",
+      "slug": "liugui",
+      "file_json": "pois_e_liugui.json",
+      "file_js": "pois_e_liugui.js",
+      "size_kb": 9.5,
+      "poi_count": 24,
+      "category_counts": {
+        "加油站": 1,
+        "禮儀／葬儀相關": 2,
+        "宮廟／陣頭熱點": 21
+      },
+      "data_hash": "d8df136b8742",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "甲仙區",
+      "slug": "jiaxian",
+      "file_json": "pois_e_jiaxian.json",
+      "file_js": "pois_e_jiaxian.js",
+      "size_kb": 137.2,
+      "poi_count": 368,
+      "category_counts": {
+        "加油站": 38,
+        "禮儀／葬儀相關": 54,
+        "變電所": 20,
+        "資源回收／廢棄物場": 6,
+        "宮廟／陣頭熱點": 197,
+        "高架道路": 44,
+        "施工噪音": 9
+      },
+      "data_hash": "ee8cda9a2768",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "杉林區",
+      "slug": "shanlin",
+      "file_json": "pois_e_shanlin.json",
+      "file_js": "pois_e_shanlin.js",
+      "size_kb": 10.2,
+      "poi_count": 26,
+      "category_counts": {
+        "加油站": 1,
+        "禮儀／葬儀相關": 4,
+        "宮廟／陣頭熱點": 20,
+        "施工噪音": 1
+      },
+      "data_hash": "c81c516bc2b2",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "內門區",
+      "slug": "neimen",
+      "file_json": "pois_e_neimen.json",
+      "file_js": "pois_e_neimen.js",
+      "size_kb": 44.6,
+      "poi_count": 118,
+      "category_counts": {
+        "加油站": 10,
+        "禮儀／葬儀相關": 29,
+        "變電所": 6,
+        "資源回收／廢棄物場": 1,
+        "宮廟／陣頭熱點": 53,
+        "高架道路": 15,
+        "施工噪音": 2,
+        "瓦斯行": 2
+      },
+      "data_hash": "d3406445c5b7",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "茂林區",
+      "slug": "maolin",
+      "file_json": "pois_e_maolin.json",
+      "file_js": "pois_e_maolin.js",
+      "size_kb": 15.3,
+      "poi_count": 40,
+      "category_counts": {
+        "加油站": 1,
+        "禮儀／葬儀相關": 26,
+        "宮廟／陣頭熱點": 13
+      },
+      "data_hash": "0704b86416a8",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "桃源區",
+      "slug": "taoyuan",
+      "file_json": "pois_e_taoyuan.json",
+      "file_js": "pois_e_taoyuan.js",
+      "size_kb": 2.3,
+      "poi_count": 5,
+      "category_counts": {
+        "加油站": 1,
+        "禮儀／葬儀相關": 2,
+        "宮廟／陣頭熱點": 2
+      },
+      "data_hash": "e352e1d4aa16",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    },
+    {
+      "district": "那瑪夏區",
+      "slug": "namaxia",
+      "file_json": "pois_e_namaxia.json",
+      "file_js": "pois_e_namaxia.js",
+      "size_kb": 51.0,
+      "poi_count": 135,
+      "category_counts": {
+        "加油站": 11,
+        "禮儀／葬儀相關": 35,
+        "變電所": 3,
+        "宮廟／陣頭熱點": 69,
+        "高架道路": 15,
+        "施工噪音": 2
+      },
+      "data_hash": "c63d77be0a91",
+      "fetched_at": "2026-12-26T23:46:43+08:00"
+    }
+  ]
+}
