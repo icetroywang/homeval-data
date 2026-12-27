@@ -4,37 +4,36 @@
   "city_name": "高雄市",
   "source": "osm_overpass",
   "credit": "© OpenStreetMap contributors (ODbL) — 公開候選點位均標記為 pending_verify，請現場覆核",
-  "updated_at": "2026-12-26T23:48:23+08:00",
-  "last_scope": "新興區",
+  "updated_at": "2026-12-27T09:24:34+08:00",
+  "last_scope": "小港區",
   "last_mirror": "https://overpass-api.de/api/interpreter",
   "stats": {
-    "poi_total": 4326,
+    "poi_total": 4641,
     "districts_fetched": 38,
     "districts_with_pois": 38,
-    "last_fetched_count": 343,
+    "last_fetched_count": 159,
     "last_category_counts": {
-      "加油站": 40,
-      "禮儀／葬儀相關": 13,
-      "變電所": 14,
-      "資源回收／廢棄物場": 10,
-      "KTV／特種營業": 16,
-      "宮廟／陣頭熱點": 123,
-      "高架道路": 15,
-      "施工噪音": 104,
-      "犬舍／寵物寄養": 8
+      "加油站": 12,
+      "禮儀／葬儀相關": 72,
+      "變電所": 11,
+      "資源回收／廢棄物場": 8,
+      "KTV／特種營業": 2,
+      "宮廟／陣頭熱點": 29,
+      "高架道路": 7,
+      "施工噪音": 18
     },
     "total_category_counts": {
-      "加油站": 451,
-      "變電所": 181,
-      "KTV／特種營業": 70,
-      "宮廟／陣頭熱點": 1880,
-      "施工噪音": 532,
-      "禮儀／葬儀相關": 743,
+      "加油站": 482,
+      "禮儀／葬儀相關": 786,
+      "變電所": 194,
+      "資源回收／廢棄物場": 117,
+      "KTV／特種營業": 83,
+      "宮廟／陣頭熱點": 1975,
+      "高架道路": 293,
+      "施工噪音": 629,
+      "犬舍／寵物寄養": 61,
       "收容中心": 5,
-      "犬舍／寵物寄養": 55,
-      "資源回收／廢棄物場": 109,
-      "瓦斯行": 16,
-      "高架道路": 284
+      "瓦斯行": 16
     }
   },
   "files": [
@@ -43,17 +42,21 @@
       "slug": "yancheng",
       "file_json": "pois_e_yancheng.json",
       "file_js": "pois_e_yancheng.js",
-      "size_kb": 13.5,
-      "poi_count": 35,
+      "size_kb": 100.6,
+      "poi_count": 271,
       "category_counts": {
-        "加油站": 2,
-        "變電所": 2,
-        "KTV／特種營業": 2,
-        "宮廟／陣頭熱點": 27,
-        "施工噪音": 2
+        "加油站": 31,
+        "禮儀／葬儀相關": 4,
+        "變電所": 10,
+        "資源回收／廢棄物場": 8,
+        "KTV／特種營業": 15,
+        "宮廟／陣頭熱點": 105,
+        "高架道路": 3,
+        "施工噪音": 89,
+        "犬舍／寵物寄養": 6
       },
-      "data_hash": "f5ce65bec5fc",
-      "fetched_at": "2026-12-26T23:46:43+08:00"
+      "data_hash": "ec4443e0e723",
+      "fetched_at": "2026-12-27T09:19:36+08:00"
     },
     {
       "district": "鼓山區",
@@ -236,20 +239,20 @@
       "slug": "xiaogang",
       "file_json": "pois_e_xiaogang.json",
       "file_js": "pois_e_xiaogang.js",
-      "size_kb": 30.6,
-      "poi_count": 80,
+      "size_kb": 59.8,
+      "poi_count": 159,
       "category_counts": {
-        "加油站": 10,
-        "禮儀／葬儀相關": 33,
-        "變電所": 6,
+        "加油站": 12,
+        "禮儀／葬儀相關": 72,
+        "變電所": 11,
         "資源回收／廢棄物場": 8,
         "KTV／特種營業": 2,
-        "宮廟／陣頭熱點": 12,
-        "高架道路": 1,
-        "施工噪音": 8
+        "宮廟／陣頭熱點": 29,
+        "高架道路": 7,
+        "施工噪音": 18
       },
-      "data_hash": "f6cdb2292107",
-      "fetched_at": "2026-12-26T23:46:43+08:00"
+      "data_hash": "9a412a270f75",
+      "fetched_at": "2026-12-27T09:24:34+08:00"
     },
     {
       "district": "鳳山區",
