@@ -1,0 +1,324 @@
+{
+  "schema_version": "2.0",
+  "generated_at": "2027-01-01T16:25:54+08:00",
+  "dataset_version": "2026-12-21",
+  "note": "僅供放置於 homeval-data repo 根目錄；請勿覆蓋 data/latest/（由 moi_realprice_etl.yml 維護）",
+  "file_count": 78,
+  "total_cases": 8010,
+  "total_txs": 23864,
+  "total_pois": 4001,
+  "files": {
+    "manifest.json": {
+      "bytes": 15794,
+      "sha256": "ffcd26f76215ee5d85e8fc284f333cbf11848701a98457963a396bd094c0b30d"
+    },
+    "e_yancheng.json": {
+      "bytes": 149380,
+      "sha256": "34070dcc5f5a48574af75731020c5663d70a96564dc977ae3ac48333468cfeb4"
+    },
+    "e_gushan.json": {
+      "bytes": 769187,
+      "sha256": "382a013d49c9a84165cadec5ac8e73c45f0bd8e383ddb5ac4d972e35ffa0e3f6"
+    },
+    "e_zuoying.json": {
+      "bytes": 1302035,
+      "sha256": "30b38c57cd0ab7490f934f9b4b8d847128a67888f917ae92744071fbca9239a8"
+    },
+    "e_nanzi.json": {
+      "bytes": 1201342,
+      "sha256": "7d0bcd530148acebc1fbb19e7894474c1c81fab2e183815fde4578bef792cf0c"
+    },
+    "e_sanmin.json": {
+      "bytes": 1823352,
+      "sha256": "d2c8c31b28d07989792d517670531a0d4223994c509adf5a54bce026fa87c212"
+    },
+    "e_xinxing.json": {
+      "bytes": 739003,
+      "sha256": "05026c62c1c71d0213ed7d8e06514b15cee4f04eff16be1b67e21e8d9896e019"
+    },
+    "e_qianjin.json": {
+      "bytes": 195878,
+      "sha256": "1c228f6cb21cd2b1fa6582e05a238d91fca4f09eecbdb04556de587fb9b7faab"
+    },
+    "e_lingya.json": {
+      "bytes": 866345,
+      "sha256": "7a5425ee4959f3138066a505ae55917c1bef517798b8c39d8b585826c46a7004"
+    },
+    "e_qianzhen.json": {
+      "bytes": 681928,
+      "sha256": "44542d622f6b9bdc59363135b4e0579c4ace9a9901cf7f4feb85b5bf5aa27850"
+    },
+    "e_qijin.json": {
+      "bytes": 33059,
+      "sha256": "f431f084621d3459bb6a80e15f5c74505927c49014bd29616e702e79e159e5c5"
+    },
+    "e_xiaogang.json": {
+      "bytes": 783822,
+      "sha256": "fe38135fc65deac0e58f271394364873784720f26eaaec336ac9f271cbc3af9c"
+    },
+    "e_fengshan.json": {
+      "bytes": 1674592,
+      "sha256": "97f65b59a9664ab9fed02f0067e1d107551e40eb1f63a7889791ad5edbe876a1"
+    },
+    "e_linyuan.json": {
+      "bytes": 237013,
+      "sha256": "88be17ea9c03499aa67050af6e69386512ac3c6c7a6e9510eed2d044f678271f"
+    },
+    "e_daliao.json": {
+      "bytes": 350688,
+      "sha256": "2a35f37d55884c88c6fc70519ef808e32c082fbf9df9643a5bdea18c1b48138c"
+    },
+    "e_dashu.json": {
+      "bytes": 115189,
+      "sha256": "d96a80d4269dee55841520e4d83756ee0a757efcd75028a28cd9f5d0122d61b5"
+    },
+    "e_dashe.json": {
+      "bytes": 99418,
+      "sha256": "734829d6175f1af0330d8d1535b62944c53fa9d4cd365f8447b128a8fc7ba6e3"
+    },
+    "e_renwu.json": {
+      "bytes": 705080,
+      "sha256": "b965c7819fdefcd6f495398768ed26a1be0dd7e243ffc1a2fe2031cdfcdbb563"
+    },
+    "e_niaosong.json": {
+      "bytes": 157439,
+      "sha256": "edcc5e66ee78551ddaea960abe81e5452c631e7704c01f789333408a96b90e7a"
+    },
+    "e_gangshan.json": {
+      "bytes": 257556,
+      "sha256": "727bae9d043ff2ff2fa33146ce6c0aa31840b8f109fed1e765340f7ecf51d95f"
+    },
+    "e_qiaotou.json": {
+      "bytes": 1112161,
+      "sha256": "53c1edf274469f16b9525b7076a468cffa90460295ea131861ebe7c691f043ad"
+    },
+    "e_yanchao.json": {
+      "bytes": 111084,
+      "sha256": "a5868819541c2f287d82544dee33bae0a0a9d00af43730c23d355d75b55d8a04"
+    },
+    "e_tianliao.json": {
+      "bytes": 1681,
+      "sha256": "032244a905ab451d4830c2df28429b12c253e89ac2a46e72c76adde448c7c915"
+    },
+    "e_alian.json": {
+      "bytes": 66953,
+      "sha256": "2ff8c2569eca80faf2c719283e128611a293dc96d07cc61448c8b9362de3732f"
+    },
+    "e_luzhu.json": {
+      "bytes": 88613,
+      "sha256": "ef71367b2a3140cfca66c18439b3ec62d0c43ecf68c121341badb1803ef36db6"
+    },
+    "e_hunei.json": {
+      "bytes": 102526,
+      "sha256": "8209fa3b4d74005721ff1cf71ebfcbc8396cc8e59e48d3d6753cc6e7551b2ea2"
+    },
+    "e_qieding.json": {
+      "bytes": 56426,
+      "sha256": "d0c8e72502aa25db3e37b45e930fc92ff480af5ad26fd5765f6cae73ab9da5c8"
+    },
+    "e_yongan.json": {
+      "bytes": 8648,
+      "sha256": "c4fce33f395214dc0efab28f7050addd429e8cf7b74984273204e374e2c31e35"
+    },
+    "e_mituo.json": {
+      "bytes": 28708,
+      "sha256": "a553ae541583fa7ee5d14db0410b46a583ee045c196f9ab26335286cdb8170b5"
+    },
+    "e_ziguan.json": {
+      "bytes": 95626,
+      "sha256": "65ecc2941a4c51013a38cc6bf5995e2f40d5d3ea6a5165a01686c1dc3b13cebf"
+    },
+    "e_qishan.json": {
+      "bytes": 73440,
+      "sha256": "648630a6f117896dae09948b540a1b25f58ede497aeb08375cb500715c664e38"
+    },
+    "e_meinong.json": {
+      "bytes": 33688,
+      "sha256": "aaa31ee9dc2a94d89ee5b4c750fa87517661e93b419b0192a17c767a3cea97d6"
+    },
+    "e_liugui.json": {
+      "bytes": 8662,
+      "sha256": "92278dba8bd90570ed5a4459a71cb6c38c4b80501f159c7e364fbe0597dff9c0"
+    },
+    "e_jiaxian.json": {
+      "bytes": 8767,
+      "sha256": "28e2313e41817f2523a321f02ee58139f3454ec09576a83fe396660dde9dca2c"
+    },
+    "e_shanlin.json": {
+      "bytes": 3312,
+      "sha256": "a913128dd492ffbf44a1d7b3a781ed98d822d9c7c81d859d9dff51578e38ca07"
+    },
+    "e_neimen.json": {
+      "bytes": 5310,
+      "sha256": "f6d2b4459da99c3575e59e8287b90937719e2bfc98cda73f633f0e5b4e9f5bf2"
+    },
+    "e_maolin.json": {
+      "bytes": 851,
+      "sha256": "3fdd95d6982bada36c5af4d502dc4f96cf6103e1a0680df303681a799b36e0a1"
+    },
+    "e_taoyuan.json": {
+      "bytes": 1668,
+      "sha256": "518808f27db0185c3c3fa5e120583a50961bd7e35f67f63c5a0a7f3beefa8454"
+    },
+    "e_namaxia.json": {
+      "bytes": 3196,
+      "sha256": "b825276e0bbc3cd0c8bc4ea159b6f96de888748fe6e67bbe36e0313230e16950"
+    },
+    "pois_manifest.json": {
+      "bytes": 21644,
+      "sha256": "2e5b86b54fd2e94988302f57c27f664da7405cacdd56126a7c6788784244310e"
+    },
+    "pois_e_yancheng.json": {
+      "bytes": 13861,
+      "sha256": "f6719d1742c3b02f4ad87203d903ae329e03af186485f41f01771fbf650bf5f9"
+    },
+    "pois_e_gushan.json": {
+      "bytes": 26505,
+      "sha256": "8c09ef0d0b3c056d8791872c2a3711b0f4c74bbaed252648bc257f123a582869"
+    },
+    "pois_e_zuoying.json": {
+      "bytes": 47755,
+      "sha256": "592e45269190095cd8905cb643c4de85bd0a126341c0a6f03c49a55b721d237c"
+    },
+    "pois_e_nanzi.json": {
+      "bytes": 22822,
+      "sha256": "c5a393a11db5a26d6fe20f0da4d88287a8da254c69809f546e6f8fb349b55098"
+    },
+    "pois_e_sanmin.json": {
+      "bytes": 46381,
+      "sha256": "45184d538ed8346af43d7cd5f498490e6d953e845dd2b8cc5cf7aaab34c40b73"
+    },
+    "pois_e_xinxing.json": {
+      "bytes": 7542,
+      "sha256": "6952dd7d007729dfc03df8b8c6162fb82d22e4976744cb58edc835bf5ee3b3d5"
+    },
+    "pois_e_qianjin.json": {
+      "bytes": 15537,
+      "sha256": "ccde7ccfe46da99653edff37ce51223f6d5f7976986174913e98264b7997455c"
+    },
+    "pois_e_lingya.json": {
+      "bytes": 21374,
+      "sha256": "3109c2cf9ec911c5e59ce87d24869da4fdbcd02422063cbe6bd462b05d76fc93"
+    },
+    "pois_e_qianzhen.json": {
+      "bytes": 18364,
+      "sha256": "7fc38cabc584a7011499111100aaaa054ccc45cfb6bf34e0958ba32ccfdaddb5"
+    },
+    "pois_e_qijin.json": {
+      "bytes": 5987,
+      "sha256": "8d567d5ab592f9af539405646de5055381929142ff0eadcbb9c22b3c0a1446e9"
+    },
+    "pois_e_xiaogang.json": {
+      "bytes": 31289,
+      "sha256": "5bc0e65e3b09563ff8b6a024d2d69215c2bd2d002943cf77d98b0fdcecab2c7e"
+    },
+    "pois_e_fengshan.json": {
+      "bytes": 23834,
+      "sha256": "d76d984efaba792803b84c664c9494dbf4fe37092ce51d890dae8bd7bced4168"
+    },
+    "pois_e_linyuan.json": {
+      "bytes": 95006,
+      "sha256": "e3aa1e6e85900dd057a4b2de2a9a6defb3721cfa53573739bd907801f007b7a4"
+    },
+    "pois_e_daliao.json": {
+      "bytes": 71086,
+      "sha256": "1af428084da6d77b11c07abd08751113eb736865f56ce20aa643319ead582f52"
+    },
+    "pois_e_dashu.json": {
+      "bytes": 101844,
+      "sha256": "f007f8dfb5b3e190eb82ca87247b6384bc8af37223f3d9910b74d2b5d20c2163"
+    },
+    "pois_e_dashe.json": {
+      "bytes": 22953,
+      "sha256": "0ffc8a67eda12e9bb0efc8152cc3a717fb2dfa80eae44b9391837b7ee16f1128"
+    },
+    "pois_e_renwu.json": {
+      "bytes": 21819,
+      "sha256": "4e604c1702d5b34414dc9f72a19c0568c392304348d0e9937d6403dfe3d05841"
+    },
+    "pois_e_niaosong.json": {
+      "bytes": 20260,
+      "sha256": "a0e09e0e237a67c168cb975f1cebc138ba9770590dc0c2048644af91ccde29e8"
+    },
+    "pois_e_gangshan.json": {
+      "bytes": 26181,
+      "sha256": "f664791b82f477d647576d5dd3a070697cbde5d8c94209ce9134f03033db2060"
+    },
+    "pois_e_qiaotou.json": {
+      "bytes": 11019,
+      "sha256": "6f41925d85b6a314daf1272f8a7d1d09d6905835d50bf896d7ace9c581aa07bf"
+    },
+    "pois_e_yanchao.json": {
+      "bytes": 29856,
+      "sha256": "50e7bfe3fd0ba6ceda5fa1a4baac0644b43f6beff96dc11fec7f1cc262bb8a75"
+    },
+    "pois_e_tianliao.json": {
+      "bytes": 11821,
+      "sha256": "2e261df39b5a0656f022448b065e50631393378c922887b29731856b88f9016d"
+    },
+    "pois_e_alian.json": {
+      "bytes": 43035,
+      "sha256": "5d20fe581662cfaa6c7b52d4341d54214f73b9d6e5bd5596226c67cc3c03f1fb"
+    },
+    "pois_e_luzhu.json": {
+      "bytes": 12725,
+      "sha256": "40f2515c10213b98084b9b8b1b0f202b2b6c836241cd797b3edff53e87156782"
+    },
+    "pois_e_hunei.json": {
+      "bytes": 260580,
+      "sha256": "1f69b5dfbeefe57d85071941db89e175cf42add8e59eb2538c46b12b42a227ac"
+    },
+    "pois_e_qieding.json": {
+      "bytes": 189857,
+      "sha256": "ba110050c49584f11192352dbbdce5009d860763256a9e810f00ce8d7d41f95f"
+    },
+    "pois_e_yongan.json": {
+      "bytes": 6948,
+      "sha256": "446fe35e27a26de3d6bf16d35f009e29848d9bdde0b7763aff4ddc7ceed14539"
+    },
+    "pois_e_mituo.json": {
+      "bytes": 5133,
+      "sha256": "3097cd4bae1458ed361db7f155d4d0b237bf334787932b7e33b28c1d639f13e4"
+    },
+    "pois_e_ziguan.json": {
+      "bytes": 12855,
+      "sha256": "abb9ab36f896129234322221952d6a58e4d8cf19bd0de930a535d495fe85187b"
+    },
+    "pois_e_qishan.json": {
+      "bytes": 21315,
+      "sha256": "f678831d8955fe89f1f979cd6a097d0407ad1feba20f26c8a481fc0bba13d3cf"
+    },
+    "pois_e_meinong.json": {
+      "bytes": 25284,
+      "sha256": "c44b793d0139bdab70746b71ca6b64e23329ab98dd9ca028a1dbb5a02e3776b8"
+    },
+    "pois_e_liugui.json": {
+      "bytes": 9735,
+      "sha256": "c41c4aed4e703a176bdd3032e10e3dad56ccf584350e7048b687d3bbe6ae4108"
+    },
+    "pois_e_jiaxian.json": {
+      "bytes": 140482,
+      "sha256": "2c6d10b2120eb4448299246449254d254df4572a61b43d2ac6548e5101b37e1e"
+    },
+    "pois_e_shanlin.json": {
+      "bytes": 10452,
+      "sha256": "158422913996fbe411fe4eb02aaeab540a9d41ae64e6ed0b87e024014921d0a6"
+    },
+    "pois_e_neimen.json": {
+      "bytes": 45713,
+      "sha256": "cf3d6498cf0f4e409f36ef1bf4185bb2ce1582b2d40c97496ba0b956948103d5"
+    },
+    "pois_e_maolin.json": {
+      "bytes": 15686,
+      "sha256": "7d35b2cc80dae1a5b5ea10229d70f33d64cd1f8e37a479fe7b2b91cd822050a2"
+    },
+    "pois_e_taoyuan.json": {
+      "bytes": 2398,
+      "sha256": "1eb4d59f8f82f633e6a2bbce8d78fd5c71af95857185b0c8e8a66cc76952a1cf"
+    },
+    "pois_e_namaxia.json": {
+      "bytes": 52246,
+      "sha256": "0b610f1c6ec49efae7306be8530120426b7a97bfb34736128e0689c42d6dcbb0"
+    }
+  }
+}
